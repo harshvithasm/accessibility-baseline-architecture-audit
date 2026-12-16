@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessibility Architecture Audit</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Accessibility Architecture Audit</h1>
+        <p>Python Full-Stack Project</p>
+    </header>
+
+    <main>
+        <section aria-labelledby="health-heading">
+            <h2 id="health-heading">Backend Health Monitor</h2>
+
+            <p>
+                Check whether the Python backend server is online.
+            </p>
+
+            <button id="check-status">
+                Check Server Status
+            </button>
+
+            <p id="status-message" role="status" aria-live="polite">
+                Status has not been checked yet.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Accessibility Architecture Audit Project</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
