@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Employee dashboard reports">
+    <title>Reports | Employee Dashboard</title>
+</head>
+
+<body>
+
+    <a href="#main-content">Skip to main content</a>
+
+    <header>
+        <h1>Employee Dashboard</h1>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="../index.html">Dashboard</a></li>
+                <li><a href="employees.html">Employees</a></li>
+                <li><a href="reports.html" aria-current="page">Reports</a></li>
+                <li><a href="settings.html">Settings</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <aside aria-label="Reports navigation">
+        <nav aria-label="Reports menu">
+            <h2>Menu</h2>
+            <ul>
+                <li><a href="../index.html#overview">Overview</a></li>
+                <li><a href="employees.html">Employee List</a></li>
+                <li><a href="../index.html#add-employee">Add Employee</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main id="main-content">
+
+        <section aria-labelledby="reports-heading">
+            <h2 id="reports-heading">Employee Reports</h2>
+            <p>View employee statistics and department summaries.</p>
+
+            <article>
+                <h3>Total Employees</h3>
+                <p>120</p>
+            </article>
+
+            <article>
+                <h3>Active Employees</h3>
+                <p>105</p>
+            </article>
+
+            <article>
+                <h3>Inactive Employees</h3>
+                <p>15</p>
+            </article>
+        </section>
+
+        <section aria-labelledby="department-heading">
+            <h2 id="department-heading">Department Summary</h2>
+
+            <table>
+                <caption>Employee count by department</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Department</th>
+                        <th scope="col">Employee Count</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Development</td>
+                        <td>65</td>
+                    </tr>
+
+                    <tr>
+                        <td>Testing</td>
+                        <td>35</td>
+                    </tr>
+
+                    <tr>
+                        <td>Human Resources</td>
+                        <td>20</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Employee Dashboard. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

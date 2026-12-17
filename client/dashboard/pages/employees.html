@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Manage employee records">
+    <title>Employees | Employee Dashboard</title>
+</head>
+
+<body>
+
+    <a href="#main-content">Skip to main content</a>
+
+    <header>
+        <h1>Employee Dashboard</h1>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="../index.html">Dashboard</a></li>
+                <li><a href="employees.html" aria-current="page">Employees</a></li>
+                <li><a href="reports.html">Reports</a></li>
+                <li><a href="settings.html">Settings</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <aside aria-label="Employee navigation">
+        <nav aria-label="Employee menu">
+            <h2>Menu</h2>
+            <ul>
+                <li><a href="../index.html#overview">Overview</a></li>
+                <li><a href="employees.html">Employee List</a></li>
+                <li><a href="../index.html#add-employee">Add Employee</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main id="main-content">
+
+        <section aria-labelledby="employees-heading">
+            <h2 id="employees-heading">Employee Management</h2>
+            <p>View and manage employee information.</p>
+
+            <table>
+                <caption>Registered employee records</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Employee ID</th>
+                        <th scope="col">Name</th>
+                        <th scope="col">Department</th>
+                        <th scope="col">Email</th>
+                        <th scope="col">Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>EMP001</td>
+                        <td>Arun Kumar</td>
+                        <td>Development</td>
+                        <td>arun@example.com</td>
+                        <td>
+                            <span aria-label="Employment status: Inactive">Inactive</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>EMP002</td>
+                        <td>Priya</td>
+                        <td>Testing</td>
+                        <td>priya@example.com</td>
+                        <td>
+                            <span aria-label="Employment status: Active">Active</span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Employee Dashboard. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

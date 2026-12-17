@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Employee dashboard settings">
+    <title>Settings | Employee Dashboard</title>
+</head>
+
+<body>
+
+    <a href="#main-content">Skip to main content</a>
+
+    <header>
+        <h1>Employee Dashboard</h1>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="../index.html">Dashboard</a></li>
+                <li><a href="employees.html">Employees</a></li>
+                <li><a href="reports.html">Reports</a></li>
+                <li><a href="settings.html" aria-current="page">Settings</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <aside aria-label="Settings navigation">
+        <nav aria-label="Settings menu">
+            <h2>Menu</h2>
+            <ul>
+                <li><a href="../index.html#overview">Overview</a></li>
+                <li><a href="employees.html">Employee List</a></li>
+                <li><a href="../index.html#add-employee">Add Employee</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main id="main-content">
+
+        <section aria-labelledby="settings-heading">
+            <h2 id="settings-heading">Dashboard Settings</h2>
+            <p>Manage your dashboard preferences.</p>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Profile Settings</legend>
+
+                    <div>
+                        <label for="username">Username</label>
+                        <input
+                            type="text"
+                            id="username"
+                            name="username"
+                            required
+                            minlength="3"
+                            autocomplete="username"
+                        >
+                    </div>
+
+                    <div>
+                        <label for="email">Email Address</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            required
+                            autocomplete="email"
+                        >
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Notification Preferences</legend>
+
+                    <div>
+                        <input
+                            type="checkbox"
+                            id="email-notifications"
+                            name="notifications"
+                            value="email"
+                        >
+                        <label for="email-notifications">
+                            Receive email notifications
+                        </label>
+                    </div>
+
+                    <div>
+                        <input
+                            type="checkbox"
+                            id="system-notifications"
+                            name="notifications"
+                            value="system"
+                        >
+                        <label for="system-notifications">
+                            Receive system notifications
+                        </label>
+                    </div>
+                </fieldset>
+
+                <button type="submit">Save Settings</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Employee Dashboard. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

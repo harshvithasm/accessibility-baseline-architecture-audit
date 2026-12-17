@@ -220,3 +220,46 @@ The project provides a foundation for future accessibility improvements and full
 
 **Project:** Accessibility Baseline & Repository Architecture Audit  
 **Category:** Python Full-Stack Development Internship Project
+
+## Task 3: Semantic HTML5 & Accessible Component Architecture
+
+### Overview
+Developed a multi-page Employee Management Dashboard using semantic HTML5 and accessibility best practices as part of the RabTech Academy Full Stack Web Development Internship.
+
+### Pages Implemented
+- Dashboard: Employee statistics, employee table, and employee registration form.
+- Employees: Employee records and department information.
+- Reports: Employee statistics and department summary.
+- Settings: Profile and notification preferences.
+
+### Technical Implementation
+- Semantic HTML5 elements: header, nav, main, aside, section, article, and footer.
+- Accessible navigation with skip links and ARIA labels.
+- Accessible forms using labels, fieldsets, legends, and validation attributes.
+- Semantic data tables using caption, thead, tbody, and scoped column headers.
+- Native HTML dialog element for employee information.
+
+### Accessibility and Validation
+- All four HTML pages validated using the W3C Markup Validation Service.
+- Zero HTML validation errors.
+- Keyboard accessibility checks performed.
+- Navigation tested across all four pages.
+
+### Project Structure
+```text
+client/dashboard/
+├── index.html
+├── pages/
+│   ├── employees.html
+│   ├── reports.html
+│   └── settings.html
+├── components/
+├── css/
+│   └── style.css
+└── js/
+    ├── app.js
+    └── components/
+```
+
+### Technologies Used
+HTML5, Semantic HTML, ARIA, Accessibility Standards, W3C HTML Validator.
