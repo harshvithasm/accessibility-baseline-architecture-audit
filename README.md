@@ -263,3 +263,28 @@ client/dashboard/
 
 ### Technologies Used
 HTML5, Semantic HTML, ARIA, Accessibility Standards, W3C HTML Validator.
+## Task 4: Responsive Design Tokens & Mobile-First CSS Architecture
+
+### Features Implemented
+
+- CSS custom properties for colors, typography, spacing, shadows, and border radius.
+- Dark theme color variables.
+- Responsive dashboard layout using CSS Grid and Flexbox.
+- Responsive breakpoints for mobile, tablet, laptop, and desktop.
+- Glassmorphism effects and card hover transitions.
+- Responsive employee tables with horizontal scrolling inside table containers.
+- Improved table header contrast in dark mode.
+- Keyboard focus indicators.
+
+### Responsive Testing
+
+Tested the dashboard at the following viewport widths:
+
+| Device | Width |
+|---|---:|
+| Mobile | 320px |
+| Tablet | 768px |
+| Laptop | 1024px |
+| Desktop | 1440px |
+
+Screenshots are available in `docs/screenshots/`.
